@@ -13,7 +13,8 @@ public class RazorpayService {
 
 	public PaymentLinkResponse createPaymentLink(User user, Payment payment) {
 		
-	
+		return null;
+		
 	}
 	
 }
