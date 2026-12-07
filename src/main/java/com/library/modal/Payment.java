@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.UpdateTimestamp;
 
 import com.library.domain.PaymentGateway;
 import com.library.domain.PaymentStatus;
@@ -43,7 +44,7 @@ public class Payment {
 	
 	private PaymentType paymentType;
 	
-	private PaymentStatus paymentStatus;
+	private PaymentStatus status;
 	
 	@Enumerated(EnumType.STRING)
 	private PaymentGateway gateway;
@@ -67,6 +68,11 @@ public class Payment {
 	private LocalDateTime completedAt;
 	
 	
-	private LocalDateTime
+	
+	@CreationTimestamp
+	private LocalDateTime createdAt;
+	
+	@UpdateTimestamp
+	private LocalDateTime updatedAt;
 	
 }
