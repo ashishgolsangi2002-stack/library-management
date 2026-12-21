@@ -2,7 +2,7 @@
 
 A Java/Spring Boot backend project for managing a library catalogue, genres, users, subscriptions, and related payment workflows. The repository currently contains backend code only; it does not include a web or mobile frontend.
 
-> **Project status: work in progress.** The current default branch has not been verified as buildable. The Maven project references `com.spring:moneymanager:0.0.1-SNAPSHOT`, which is not available from the configured repositories, and application code still needs compile fixes. Some service methods and workflows are incomplete. Treat the API list below as an overview of the intended/current surface, not a production-ready contract.
+
 
 ## What’s in the repository
 
@@ -26,34 +26,7 @@ A Java/Spring Boot backend project for managing a library catalogue, genres, use
 - MySQL available locally, or a database configuration you provide
 - Git
 
-## Getting started
 
-1. Clone the repository and enter the project directory:
-
-   ```bash
-   git clone https://github.com/ashishgolsangi2002-stack/library-management.git
-   cd library-management
-   ```
-
-2. Configure the database and mail settings in `src/main/resources/application.properties` for your environment. The checked-in configuration is intended for local development and uses MySQL on `localhost:3306`, database `librarydb`, and application port `5000`. Do not put real passwords, signing keys, or other credentials in source control.
-
-3. Resolve the build blocker before running Maven: either make `com.spring:moneymanager:0.0.1-SNAPSHOT` available to Maven or remove that dependency if it is not required. The source also needs compile errors fixed before the application can run.
-
-4. Once the project builds, run the application with:
-
-   ```bash
-   bash mvnw spring-boot:run
-   ```
-
-   The configured server port is `5000`.
-
-Run the current tests with:
-
-```bash
-bash mvnw test
-```
-
-The repository currently has only a minimal Spring context-load test; it does not yet provide meaningful coverage of the API workflows. These commands are documented for when the build blocker and compile errors have been resolved.
 
 ## API overview
 
