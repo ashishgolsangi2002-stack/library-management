@@ -12,7 +12,7 @@ SubscriptionPlanDTO updateSubscriptionPlan(Long planId, SubscriptionPlanDTO plan
 
 void deleteSubscriptionPlan(Long PlanId);
 
-List<subscriptionPlanDTO> getAllSubscriptionPlan();
+List<SubscriptionPlanDTO> getAllSubscriptionPlan();
 
 SubscriptionPlanDTO getSubscriptionPlan(Long planId);
 

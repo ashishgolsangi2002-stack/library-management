@@ -2,8 +2,12 @@ package com.library;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
+
+import com.library.configuration.RazorpayConfig;
 
 @SpringBootApplication
+@EnableConfigurationProperties(RazorpayConfig.class)
 public class LibraryManagementApplication {
 
 	public static void main(String[] args) {
