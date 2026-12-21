@@ -35,17 +35,13 @@ public class RazorpayService {
 			Long amountInPaisa= payment.getAmount()*(new java.math.BigDecimal("100")).intValue();
 
 			JSONObject paymentLinkRequest = new JSONObject();
-			paymentLinkRequest.put("name", user.getFullName());
-			customer.put("email", user.getEmail());
-			customer.put("contact", user.getPhone());
-			request.put("customer", customer);
-
-			PaymentLink link = client.paymentLink.create(request);
-
-			PaymentLinkResponse response = new PaymentLinkResponse();
-			response.setPayment_link_id(link.get("id").toString());
-			response.setPayment_link_url(link.get("short_url").toString());
-			return response;
+			paymentLinkRequest.put("amount",amountInPaisa);
+			paymentLinkRequest.put("currency", "INR");
+			paymentLinkRequest.put("description", payment.getDescription());
+			
+			JSONObject customer= new JSONObject();
+			
+			
 		} catch (RazorpayException e) {
 			throw new RuntimeException(e);
 		}
