@@ -71,7 +71,7 @@ public class SubscriptionPlanServiceImpl implements SubscriptionPlanService {
 	}
 
 	@Override
-	public SubscriptionPlanDTO getSubscriptionPlan(Long planId) {
+	public  SubscriptionPlan SubscriptionPlanCode(String subscriptionPlanCode) throws Exception{
 		// TODO Auto-generated method stub
 		return null;
 	}
